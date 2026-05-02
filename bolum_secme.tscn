@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bs244wsrrfhi2"]
+
+[ext_resource type="Script" uid="uid://du8vmilmy068v" path="res://bolum_secme.gd" id="1_2d6jm"]
+[ext_resource type="Texture2D" uid="uid://hrqayr8ru7tq" path="res://eeeeeeeeeeeeeeEkran görüntüsü 2026-04-16 200643.png" id="2_x7jdx"]
+[ext_resource type="AudioStream" uid="uid://bq3siwbbnbrjd" path="res://magpiemusic-action-trailer-promo-rock-513687.mp3" id="3_45jke"]
+
+[node name="bolum_secme" type="Control" unique_id=422919573]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_right = 23.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2d6jm")
+
+[node name="EeeeeeeeeeeeeeEkranGörüntüsü20260416200643" type="Sprite2D" parent="." unique_id=642045940]
+position = Vector2(584.625, 329.37503)
+scale = Vector2(3.449265, 2.9430802)
+texture = ExtResource("2_x7jdx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1691080000]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=423725272]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="." unique_id=871178320]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 107.0
+offset_right = 244.0
+offset_bottom = 206.0
+theme_override_font_sizes/font_size = 66
+text = "1
+"
+
+[node name="Button2" type="Button" parent="." unique_id=467870117]
+layout_mode = 0
+offset_left = 291.0
+offset_top = 104.0
+offset_right = 420.0
+offset_bottom = 203.0
+theme_override_font_sizes/font_size = 66
+text = "2"
+
+[node name="Button3" type="Button" parent="." unique_id=1752340695]
+layout_mode = 0
+offset_left = 985.0
+offset_top = 43.0
+offset_right = 1104.0
+offset_bottom = 123.0
+theme_override_colors/font_color = Color(0.7410247, 0.25272086, 0.22688395, 1)
+theme_override_colors/font_focus_color = Color(0.49029213, 0.20427725, 0.099628545, 1)
+theme_override_colors/font_pressed_color = Color(0.4996311, 0.24486384, 0.1928854, 1)
+theme_override_colors/font_hover_color = Color(0.5729808, 0.30203104, 0.24386114, 1)
+theme_override_colors/font_outline_color = Color(0.43038243, 0.1721935, 0.10023364, 1)
+theme_override_font_sizes/font_size = 28
+text = "Geri"
+
+[node name="Label" type="Label" parent="." unique_id=359552011]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 0
+offset_left = 106.0
+offset_top = 31.0
+offset_right = 322.0
+offset_bottom = 77.0
+theme_override_font_sizes/font_size = 33
+text = "Bölüm Seçimi"
+
+[node name="Label2" type="Label" parent="." unique_id=855730531]
+layout_mode = 0
+offset_left = 297.0
+offset_top = 209.0
+offset_right = 415.0
+offset_bottom = 258.0
+text = "Yakın zamanda
+       Gelicek"
+
+[node name="ArkaplanMüziği" type="AudioStreamPlayer2D" parent="." unique_id=2045832175]
+position = Vector2(-0.4201355, -232.03368)
+scale = Vector2(1.0000002, 1.0000002)
+stream = ExtResource("3_45jke")
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

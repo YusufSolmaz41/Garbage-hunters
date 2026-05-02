@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://oqcnlukscgg5"]
+
+[ext_resource type="Script" uid="uid://d2mjmnuo4ep0f" path="res://sonuc.gd" id="1_8r2tp"]
+[ext_resource type="Texture2D" uid="uid://cf71ipdtkaho2" path="res://arkaplan.png" id="2_vc76i"]
+
+[node name="Sonuc" type="Control" unique_id=2140398057]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8r2tp")
+
+[node name="Arkaplan" type="Sprite2D" parent="." unique_id=238422441]
+position = Vector2(583.00006, 327.5)
+scale = Vector2(2.1014493, 2.23)
+texture = ExtResource("2_vc76i")
+
+[node name="Label" type="Label" parent="." unique_id=393621006]
+layout_mode = 0
+offset_left = 426.0
+offset_top = 211.0
+offset_right = 760.0
+offset_bottom = 273.0
+theme_override_font_sizes/font_size = 30
+text = "\"𝑻𝒆𝒃𝒓𝒊𝒌𝒍𝒆𝒓 𝑩𝒊𝒕𝒊𝒓𝒅𝒊𝒏𝒊𝒛!\""
+
+[node name="SkorLabel" type="Label" parent="." unique_id=677526081]
+layout_mode = 0
+offset_left = 343.0
+offset_top = 295.0
+offset_right = 830.0
+offset_bottom = 337.0
+theme_override_font_sizes/font_size = 27
+text = "\"𝑩𝒖 𝑩𝒐̈𝒍𝒖̈𝒎𝒖̈ 𝒃𝒂𝒔̧𝒂𝒓ı𝒚𝒍𝒂 𝒕𝒂𝒎𝒂𝒎𝒍𝒂𝒅ı𝒏!\""
+
+[node name="LobiButonu" type="Button" parent="." unique_id=649690787]
+layout_mode = 0
+offset_left = 529.0
+offset_top = 417.0
+offset_right = 647.0
+offset_bottom = 467.0
+text = "Ana Menü"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=411671615]
+
+[connection signal="pressed" from="LobiButonu" to="." method="_on_lobi_butonu_pressed"]
